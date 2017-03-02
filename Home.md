@@ -1,7 +1,5 @@
 Welcome to the playground wiki!
 
-[[_TOC_]]
-
 [[Link to local page|subfile]]
 
 ## Notes
